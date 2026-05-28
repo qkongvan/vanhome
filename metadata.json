@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Remix: ALL IN KOC OK",
+  "description": "AI Creative Engine specializing in Real Estate, Footwear, and Content Marketing using Gemini 3 Flash Preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
